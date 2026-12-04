@@ -1,0 +1,23 @@
+# WallPreview AI Studio
+> AI-powered visualizer for wall decor, wallpaper, framing, and interior merchant businesses to preview designs realistically on room walls.
+
+## Overview
+WallPreview AI Studio is a specialized B2B SaaS platform designed for interior designers, frame shops, wallpaper merchants, and home-improvement showrooms. It bridges the gap between physical sample swatches and final customer decisions by instantly rendering high-definition, photorealistic previews of wallpapers, marble sheets, and acoustic fluted louvers directly onto actual customer room photographs.
+
+## Core Features
+- **3D Perspective Mapping**: Automatically aligns wallpapers and fluted louvers to room geometry and wall angles.
+- **Ambient Occlusion & Lighting Matching**: Transfers room sunlight, corner shadows, and overhead spotlight washes onto materials for physical realism.
+- **Realistic Shadow Rendering**: Dynamically casts contact drop shadows from architectural battens onto adjacent walls.
+- **Digital Showrooms & Client Links**: Generates branded public showroom links (`?showroom={uid}`) where customers can view catalogues and send direct WhatsApp enquiries.
+- **Square Footage Cost Calculator**: Aggregates material rates and wall dimensions to provide instant project cost estimates.
+- **Professional PDF Reports & Social Sharing**: Instantly exports quotation reports as PDF and generates shareable social media links.
+
+## Primary Use Cases
+- **Interior Designers**: Present concept designs to clients with zero guesswork and eliminate expensive physical mockups.
+- **Wallpaper & Tile Merchants**: Provide customers with digital sample trial experiences and shareable showroom catalogs.
+- **Frame & Acoustic Panel Shops**: Showcase vertical WPC fluted louvers and wall panels on realistic bare architectural walls.
+
+## Key Links & Resources
+- Official Website: [https://wallpreview.ai.studio/](https://wallpreview.ai.studio/)
+- Live Visualizer: [https://wallpreview.ai.studio/](https://wallpreview.ai.studio/)
+- Contact Support: support@wallpreview.ai.studio

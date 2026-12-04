@@ -1,0 +1,33 @@
+# robots.txt for WallPreview AI Studio (https://wallpreview.ai.studio/)
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+
+# OpenAI Crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: OAI-AdsBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Other Major Search & AI Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://wallpreview.ai.studio/sitemap.xml

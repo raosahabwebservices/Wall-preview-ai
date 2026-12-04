@@ -1,0 +1,52 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    // Saved wall designs per user
+    match /users/{userId}/designs/{designId} {
+      allow get, list, delete: if isOwner(userId);
+      allow create: if isOwner(userId)
+                    && isValidId(designId)
+                    && request.resource.data.userId == request.auth.uid
+                    && request.resource.data.title is string
+                    && request.resource.data.title.size() > 0
+                    && request.resource.data.title.size() <= 120;
+      allow update: if isOwner(userId)
+                    && request.resource.data.userId == request.auth.uid;
+    }
+
+    // Quotation inquiries submitted by user
+    match /users/{userId}/inquiries/{inquiryId} {
+      allow get, list: if isOwner(userId);
+      allow create: if isOwner(userId)
+                    && isValidId(inquiryId)
+                    && request.resource.data.userId == request.auth.uid
+                    && request.resource.data.name is string
+                    && request.resource.data.phone is string;
+      allow update, delete: if isOwner(userId);
+    }
+
+    // Connection testing doc
+    match /test/connection {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Default deny all other paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

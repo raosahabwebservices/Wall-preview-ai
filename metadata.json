@@ -1,0 +1,7 @@
+{
+  "name": "WallPreview",
+  "description": "AI-powered Try Before You Buy visualizer for interior and decorative-material products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

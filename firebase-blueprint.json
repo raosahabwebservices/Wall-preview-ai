@@ -1,0 +1,45 @@
+{
+  "entities": {
+    "SavedDesign": {
+      "title": "SavedDesign",
+      "description": "User created wall design and material combination",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "previewUrl": { "type": "string" },
+        "roomImageUrl": { "type": "string" },
+        "layers": { "type": "string" },
+        "createdAt": { "type": "number" }
+      },
+      "required": ["id", "userId", "title", "previewUrl", "createdAt"]
+    },
+    "Inquiry": {
+      "title": "Inquiry",
+      "description": "Customer quotation and material inquiry",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "phone": { "type": "string" },
+        "wallSize": { "type": "string" },
+        "message": { "type": "string" },
+        "materialSummary": { "type": "string" },
+        "createdAt": { "type": "number" }
+      },
+      "required": ["id", "userId", "name", "phone", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/designs/{designId}": {
+      "schema": "SavedDesign",
+      "description": "Collection of saved wall designs created by the user"
+    },
+    "/users/{userId}/inquiries/{inquiryId}": {
+      "schema": "Inquiry",
+      "description": "Collection of quotation inquiries submitted by the user"
+    }
+  }
+}
